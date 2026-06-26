@@ -17,7 +17,7 @@ export function WhyChooseUs() {
           const Icon = icons[i];
           return (
             <div key={item.title} className="card p-6">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-500/10 text-primary-600 dark:bg-accent-500/15 dark:text-accent-300">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-500/10 text-primary-600 dark:bg-white/10 dark:text-white">
                 <Icon size={22} />
               </div>
               <h3 className="mt-5 font-display text-lg font-semibold text-primary-900 dark:text-secondary-100">

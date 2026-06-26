@@ -56,7 +56,7 @@ export function ContactForm() {
   if (submitted) {
     return (
       <div className="card flex flex-col items-center justify-center gap-3 p-10 text-center">
-        <CheckCircle2 size={36} className="text-accent-500 dark:text-accent-300" />
+        <CheckCircle2 size={36} className="text-accent-500 dark:text-white" />
         <h3 className="font-display text-xl font-semibold text-primary-900 dark:text-secondary-100">
           Message sent
         </h3>

@@ -166,7 +166,7 @@ export function MaterialComparison() {
           title="Why WPC/UPVC outperforms solid wood"
         />
         <div className="mt-12 overflow-hidden rounded-2xl shadow-card">
-          <div className="grid grid-cols-2 bg-primary-700 text-white dark:bg-accent-600">
+          <div className="grid grid-cols-2 bg-primary-700 text-white dark:bg-white/10">
             <div className="px-6 py-4 text-sm font-semibold sm:text-base">Traditional Wood</div>
             <div className="px-6 py-4 text-sm font-semibold sm:text-base">Alumica WPC/UPVC</div>
           </div>
@@ -181,7 +181,7 @@ export function MaterialComparison() {
                 {row.wood}
               </div>
               <div className="flex items-start gap-2 px-6 py-5 text-sm font-medium text-primary-900 dark:text-secondary-100">
-                <CheckCircle2 size={16} className="mt-0.5 shrink-0 text-accent-500 dark:text-accent-300" />
+                <CheckCircle2 size={16} className="mt-0.5 shrink-0 text-accent-500 dark:text-white" />
                 {row.wpc}
               </div>
             </div>
@@ -209,7 +209,7 @@ export function OwnerSection() {
           <h2 className="font-display text-2xl font-semibold text-primary-900 sm:text-3xl dark:text-secondary-100">
             {company.owner}
           </h2>
-          <p className="mt-1 text-sm text-accent-500 dark:text-accent-300">
+          <p className="mt-1 text-sm text-accent-500 dark:text-white">
             Founder, {company.fullName}
           </p>
           <p className="mt-5 max-w-2xl text-sm leading-relaxed text-primary-700/80 sm:text-base dark:text-secondary-200/70">
@@ -263,7 +263,7 @@ export function ProcessSection() {
             key={step.number}
             className="card group p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
           >
-            <span className="font-display text-4xl font-bold text-accent-500/30 dark:text-accent-400/20">
+            <span className="font-display text-4xl font-bold text-accent-500/30 dark:text-white/15">
               {step.number}
             </span>
             <h3 className="mt-3 font-display text-lg font-semibold text-primary-900 dark:text-secondary-100">
@@ -304,7 +304,7 @@ export function TeamSection() {
               <h3 className="mt-4 font-display text-base font-semibold text-primary-900 dark:text-secondary-100">
                 {member.name}
               </h3>
-              <p className="mt-1 text-sm text-accent-500 dark:text-accent-300">
+              <p className="mt-1 text-sm text-accent-500 dark:text-white">
                 {member.role}
               </p>
             </div>

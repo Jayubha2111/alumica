@@ -21,7 +21,7 @@ export function ProductCard({ product }: { product: Product }) {
           {product.features.slice(0, 2).map((f) => (
             <li
               key={f}
-              className="rounded-full bg-primary-500/10 px-3 py-1 text-[11px] font-medium text-primary-700 dark:bg-accent-500/15 dark:text-accent-200"
+              className="rounded-full bg-primary-500/10 px-3 py-1 text-[11px] font-medium text-primary-700 dark:bg-white/10 dark:text-white"
             >
               {f}
             </li>

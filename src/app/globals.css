@@ -12,7 +12,13 @@ html {
 }
 
 body {
-  @apply bg-secondary-50 text-primary-900 dark:bg-primary-950 dark:text-secondary-100 font-body antialiased;
+  @apply bg-secondary-50 text-primary-900 font-body antialiased;
+}
+
+.dark body,
+.dark {
+  background-color: #000000 !important;
+  color: #ffffff !important;
 }
 
 ::selection {
@@ -43,21 +49,104 @@ select:focus-visible {
 }
 
 .eyebrow {
-  @apply text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-accent-500 dark:text-accent-300;
+  @apply text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-accent-500 dark:text-white/70;
 }
 
 .section-heading {
-  @apply font-display text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight text-primary-900 dark:text-secondary-100;
+  @apply font-display text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight text-primary-900 dark:text-white;
 }
 
 .btn-primary {
-  @apply inline-flex items-center justify-center gap-2 rounded-full bg-primary-500 px-6 py-3 text-sm font-semibold text-white shadow-card transition-all duration-300 ease-smooth hover:bg-primary-600 hover:-translate-y-0.5 active:translate-y-0 dark:bg-accent-500 dark:hover:bg-accent-600;
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-primary-500 px-6 py-3 text-sm font-semibold text-white shadow-card transition-all duration-300 ease-smooth hover:bg-primary-600 hover:-translate-y-0.5 active:translate-y-0 dark:bg-white dark:text-black dark:hover:bg-white/90;
 }
 
 .btn-outline {
-  @apply inline-flex items-center justify-center gap-2 rounded-full border border-primary-500/30 bg-transparent px-6 py-3 text-sm font-semibold text-primary-700 transition-all duration-300 ease-smooth hover:border-primary-500 hover:bg-primary-500/5 dark:border-secondary-300/30 dark:text-secondary-100 dark:hover:border-secondary-300/60 dark:hover:bg-white/5;
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-primary-500/30 bg-transparent px-6 py-3 text-sm font-semibold text-primary-700 transition-all duration-300 ease-smooth hover:border-primary-500 hover:bg-primary-500/5 dark:border-white/30 dark:text-white dark:hover:border-white/60 dark:hover:bg-white/5;
 }
 
 .card {
-  @apply rounded-2xl bg-white shadow-card transition-all duration-300 ease-smooth hover:-translate-y-1 hover:shadow-lg dark:bg-primary-900 dark:shadow-card-dark;
+  @apply rounded-2xl bg-white shadow-card transition-all duration-300 ease-smooth hover:-translate-y-1 hover:shadow-lg;
 }
+
+.dark .card {
+  background-color: #111111 !important;
+  border: 1px solid #1f1f1f;
+  box-shadow: none;
+}
+
+/* Dark mode section backgrounds */
+.dark section,
+.dark footer {
+  background-color: #000000;
+}
+
+/* Header: don't force black when it's meant to be transparent (home page hero) */
+.dark header:not(.bg-transparent) {
+  background-color: #000000;
+}
+
+/* nav inside a transparent header should stay transparent */
+.dark header.bg-transparent nav {
+  background-color: transparent !important;
+}
+
+/* Specific overrides for colored sections in dark mode */
+.dark .bg-secondary-100,
+.dark .bg-secondary-50 {
+  background-color: #0a0a0a !important;
+}
+
+.dark .bg-primary-900,
+.dark .bg-primary-800,
+.dark .bg-primary-950 {
+  background-color: #000000 !important;
+}
+
+/* Text colors in dark mode */
+.dark .text-primary-700,
+.dark .text-primary-600,
+.dark .text-primary-900 {
+  color: #ffffff !important;
+}
+
+.dark .text-primary-700\/80,
+.dark .text-primary-700\/70 {
+  color: rgba(255,255,255,0.7) !important;
+}
+
+.dark .text-secondary-300\/60,
+.dark .text-secondary-200\/70 {
+  color: rgba(255,255,255,0.6) !important;
+}
+
+/* Border colors */
+.dark .border-primary-500\/10,
+.dark .border-primary-200 {
+  border-color: #1f1f1f !important;
+}
+
+/* Footer specific */
+.dark .bg-primary-700,
+.dark .bg-primary-600 {
+  background-color: #0a0a0a !important;
+}
+
+/* ── Catch-all: kill any leftover purple/accent/wood colors in dark mode ── */
+.dark [class*="bg-accent-"],
+.dark [class*="bg-wood"],
+.dark [class*="bg-primary-7"],
+.dark [class*="bg-primary-8"],
+.dark [class*="bg-primary-9"] {
+  background-color: #111111 !important;
+}
+
+.dark [class*="text-accent-"] {
+  color: #ffffff !important;
+}
+
+.dark [class*="border-accent-"],
+.dark [class*="border-primary-7"],
+.dark [class*="border-primary-8"] {
+  border-color: #2a2a2a !important;
+}
+/* Dark mode section backgrounds */

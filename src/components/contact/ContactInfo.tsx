@@ -6,7 +6,7 @@ export function ContactInfo() {
     <div className="space-y-6">
       <div className="card space-y-5 p-7 sm:p-8">
         <div className="flex items-start gap-3">
-          <MapPin size={20} className="mt-0.5 shrink-0 text-accent-500 dark:text-accent-300" />
+          <MapPin size={20} className="mt-0.5 shrink-0 text-accent-500 dark:text-white" />
           <div>
             <p className="text-sm font-semibold text-primary-900 dark:text-secondary-100">Visit Us</p>
             <p className="mt-1 text-sm text-primary-700/70 dark:text-secondary-300/60">
@@ -19,7 +19,7 @@ export function ContactInfo() {
           </div>
         </div>
         <div className="flex items-start gap-3">
-          <Phone size={20} className="mt-0.5 shrink-0 text-accent-500 dark:text-accent-300" />
+          <Phone size={20} className="mt-0.5 shrink-0 text-accent-500 dark:text-white" />
           <div>
             <p className="text-sm font-semibold text-primary-900 dark:text-secondary-100">Call Us</p>
             <a href={`tel:${company.phoneRaw}`} className="mt-1 block text-sm text-primary-700/70 dark:text-secondary-300/60">
@@ -28,7 +28,7 @@ export function ContactInfo() {
           </div>
         </div>
         <div className="flex items-start gap-3">
-          <Mail size={20} className="mt-0.5 shrink-0 text-accent-500 dark:text-accent-300" />
+          <Mail size={20} className="mt-0.5 shrink-0 text-accent-500 dark:text-white" />
           <div>
             <p className="text-sm font-semibold text-primary-900 dark:text-secondary-100">Email Us</p>
             <a href={`mailto:${company.email}`} className="mt-1 block text-sm text-primary-700/70 dark:text-secondary-300/60">
@@ -37,7 +37,7 @@ export function ContactInfo() {
           </div>
         </div>
         <div className="flex items-start gap-3">
-          <Globe size={20} className="mt-0.5 shrink-0 text-accent-500 dark:text-accent-300" />
+          <Globe size={20} className="mt-0.5 shrink-0 text-accent-500 dark:text-white" />
           <div>
             <p className="text-sm font-semibold text-primary-900 dark:text-secondary-100">Website</p>
             <a

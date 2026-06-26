@@ -20,7 +20,7 @@ export function ProductGrid() {
             onClick={() => setActive(cat)}
             className={`rounded-full px-5 py-2 text-sm font-medium transition-colors duration-200 ${
               active === cat
-                ? "bg-primary-500 text-white dark:bg-accent-500"
+                ? "bg-primary-500 text-white dark:bg-white dark:text-black"
                 : "bg-primary-500/10 text-primary-700 hover:bg-primary-500/20 dark:bg-white/5 dark:text-secondary-200 dark:hover:bg-white/10"
             }`}
           >

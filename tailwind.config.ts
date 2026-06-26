@@ -5,7 +5,6 @@ const config: Config = {
   content: [
     "./src/app/**/*.{ts,tsx}",
     "./src/components/**/*.{ts,tsx}",
-    // fallback in case kuch files bina src/ ke bhi hain
     "./app/**/*.{ts,tsx}",
     "./components/**/*.{ts,tsx}",
   ],
@@ -49,6 +48,14 @@ const config: Config = {
         wood: {
           DEFAULT: "#A87C5E",
           dark: "#6F5440",
+        },
+        // ── Dark mode ke liye pure black/white shades ──
+        dark: {
+          bg: "#000000",
+          surface: "#0a0a0a",
+          card: "#111111",
+          border: "#1f1f1f",
+          muted: "#2a2a2a",
         },
       },
       fontFamily: {
