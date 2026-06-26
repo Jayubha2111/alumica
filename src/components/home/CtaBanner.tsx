@@ -5,7 +5,7 @@ import { company } from "../../data/company";
 export function CtaBanner() {
   return (
     <section className="container-wide pb-20">
-      <div className="relative overflow-hidden rounded-3xl bg-primary-700 px-8 py-14 text-center dark:bg-accent-600 sm:px-16">
+      <div className="relative overflow-hidden rounded-3xl bg-[#4D5F7F] px-8 py-14 text-center dark:bg-accent-600 sm:px-16">
         <h2 className="font-display text-3xl font-semibold text-white sm:text-4xl">
           Ready to furnish with something that lasts?
         </h2>

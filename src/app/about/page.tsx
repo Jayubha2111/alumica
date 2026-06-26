@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
 import {
-  AboutHero,
+ AboutHero,
+  StatsSection,
   MissionVision,
+  ProcessSection,
   MaterialComparison,
+  TeamSection,
   OwnerSection,
 } from "@/src/components/about/AboutSections";
+import { FaqSection } from "../../components/about/FaqSection";
 
 export const metadata: Metadata = {
   title: "About Us | Alumica PVC World",
@@ -14,10 +18,14 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <AboutHero />
+        <AboutHero />
+      <StatsSection />
       <MissionVision />
+      <ProcessSection />
       <MaterialComparison />
+      <TeamSection />
       <OwnerSection />
+      <FaqSection />
     </>
   );
 }

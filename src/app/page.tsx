@@ -1,9 +1,10 @@
-import { Hero } from "@/src/components/home/Hero";
-import { WhyChooseUs } from "@/src/components/home/WhyChooseUs";
-import { ProductHighlights } from "@/src/components/home/ProductHighlights";
-import { AboutSnippet } from "@/src/components/home/AboutSnippet";
-import { Testimonials } from "@/src/components/home/Testimonials";
-import { CtaBanner } from "@/src/components/home/CtaBanner";
+import { Hero } from "../components/home/Hero";
+import { WhyChooseUs } from "../components/home/WhyChooseUs";
+import { ProductHighlights } from "../components/home/ProductHighlights";
+import { AboutSnippet } from "../components/home/AboutSnippet";
+import { Testimonials } from "../components/home/Testimonials";
+import { CtaBanner } from "../components/home/CtaBanner";
+import { GallerySection } from "../components/Gallery/GallerySection";
 
 export default function HomePage() {
   return (

@@ -1,32 +1,68 @@
+// src/components/Hero.tsx
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ShieldCheck } from "lucide-react";
+
+// ─── Config ───────────────────────────────────────────────
+// Yahan sirf src change karo — image ya video dono chalega
+const DESKTOP_MEDIA = "/photos/alumicavideo3.mp4";   // ya "/videos/hero-desktop.mp4"
+const MOBILE_MEDIA  = "/photos/alumicavideo3.mp4";  // ya "/videos/hero-mobile.mp4"
+// ──────────────────────────────────────────────────────────
+
+function isVideo(src: string) {
+  return /\.(mp4|webm|ogg)$/i.test(src);
+}
+
+interface MediaProps {
+  src: string;
+  alt: string;
+  className?: string;
+}
+
+function HeroMedia({ src, alt, className = "" }: MediaProps) {
+  if (isVideo(src)) {
+    return (
+      <video
+        src={src}
+        autoPlay
+        muted
+        loop
+        playsInline
+        aria-label={alt}
+        className={`absolute inset-0 h-full w-full object-cover ${className}`}
+      />
+    );
+  }
+  return (
+    <Image
+      src={src}
+      alt={alt}
+      fill
+      priority
+      className={`object-cover ${className}`}
+      sizes="100vw"
+    />
+  );
+}
 
 export function Hero() {
   return (
     <section className="relative min-h-screen overflow-hidden flex items-center">
 
-      {/* Desktop Image */}
+      {/* Desktop Media — hidden on mobile */}
       <div className="absolute inset-0 hidden md:block">
-        <Image
-          src="/photos/alumica8.jpg"
+        <HeroMedia
+          src={DESKTOP_MEDIA}
           alt="Modern WPC modular furniture installation"
-          fill
-          priority
-          className="object-cover"
-          sizes="100vw"
         />
       </div>
 
-      {/* Mobile Image */}
-      <div className="absolute inset-0 md:hidden">
-        <Image
-          src="/photos/alumica9.jpg"
+      {/* Mobile Media — hidden on desktop */}
+      <div className="absolute inset-0 block md:hidden">
+        <HeroMedia
+          src={MOBILE_MEDIA}
           alt="Modern WPC modular furniture installation"
-          fill
-          priority
-          className="object-cover object-center"
-          sizes="100vw"
+          className="object-center"
         />
       </div>
 
@@ -48,14 +84,7 @@ export function Hero() {
             </span>
           </h1>
 
-          <p className="mt-6 max-w-xl text-white/80 text-base leading-8 sm:text-lg">
-            Alumica PVC World engineers WPC furniture, UPVC doors,
-            wall panels and windows built for Indian heat, humidity
-            and pests without compromising on a wood-grade finish.
-          </p>
-
           <div className="mt-8 flex flex-col sm:flex-row gap-4">
-
             <Link
               href="/products"
               className="btn-primary inline-flex items-center justify-center gap-2"
@@ -70,15 +99,10 @@ export function Hero() {
             >
               Get a Free Quote
             </Link>
-
           </div>
 
           <div className="mt-8 flex items-center gap-3 text-white/70">
-            <ShieldCheck
-              size={20}
-              className="text-accent-300 shrink-0"
-            />
-
+            <ShieldCheck size={20} className="text-accent-300 shrink-0" />
             <span className="text-sm sm:text-base">
               10-Year Warranty on all WPC products
             </span>

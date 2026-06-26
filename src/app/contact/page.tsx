@@ -6,7 +6,7 @@ import { ContactInfo } from "@/src/components/contact/ContactInfo";
 export const metadata: Metadata = {
   title: "Contact Us | Alumica PVC World",
   description: "Get in touch with Alumica PVC World in Ahmedabad for WPC furniture, UPVC doors, panels and windows.",
-};
+}
 
 export default function ContactPage() {
   return (
